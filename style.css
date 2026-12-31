@@ -1,0 +1,19 @@
+.cent{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+table{
+	margin: 50px;
+	border: 5px solid;
+}
+
+td{
+	padding: 50px;
+	border: 2px solid;
+}
+
+th{
+	border: 2px solid;
+}
